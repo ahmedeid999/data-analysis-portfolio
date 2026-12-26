@@ -31,3 +31,6 @@ Result: **1,995 rows**. Remaining missing values are kept as `NULL` rather than 
 
 ## Limitations
 Only reported layoffs are included, many counts are missing, and the US is heavily represented.
+
+## Dashboard
+**[Open the dashboard](https://ahmedeid999.github.io/data-analysis-portfolio/SQL/world-layoffs/03-dashboard/layoffs_dashboard.html)**
